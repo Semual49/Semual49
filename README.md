@@ -2,7 +2,7 @@
 
 🎓 **Undergraduate Data Science Student** at BINUS University
 
-📍 Based in Bekasi, Indonesia
+📍 Based in Jakarta, Indonesia
 
 I build models, compare them, and document what works and what does not.
 
